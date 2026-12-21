@@ -1,0 +1,3 @@
+# release zips go on the Releases page, not in the repo
+*.zip
+*.exe
