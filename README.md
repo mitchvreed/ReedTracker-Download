@@ -4,6 +4,10 @@ A music tracker for Windows in the style of Impulse Tracker and Schism Tracker: 
 colours and IT effects, without the old limits. Sample-based instruments, a separate voice and
 mixer bus for each track, built-in EQ, compressor, bitcrusher, delay and reverb, and .IT import.
 
+![Auto-Chop on the instrument screen: a drum loop cut into 8 chops, one key each](images/auto-chop.png)
+
+*Auto-Chop splits a loop into 4 or 8 pieces across the keyboard, or place the chops yourself.*
+
 ## Download
 
 Get the latest version from the **[Releases page](../../releases/latest)**: download
@@ -11,6 +15,16 @@ Get the latest version from the **[Releases page](../../releases/latest)**: down
 Nothing needs installing.
 
 **Needs:** Windows 10 or 11, 64-bit.
+
+## Screenshots
+
+**Pattern editor (F2)**, with a 1990s .IT module loaded
+
+![The pattern editor](images/pattern-editor.png)
+
+**Sample list (F3)**
+
+![The sample list and waveform](images/samples.png)
 
 ## First run
 
